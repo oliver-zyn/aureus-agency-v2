@@ -1,40 +1,42 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Aureus Agency
 
-## Getting Started
+Landing page feita para um cliente real, a agência de marketing digital Aureus Agency (hoje Aureus Marketing). A página apresenta a agência, os serviços e os canais de contato.
 
-First, run the development server:
+**Site no ar:** https://aureus-agency-v2.vercel.app
+
+![Demo](docs/demo.png)
+
+## Funcionalidades
+
+- Página única com chamada principal e as seções Sobre, Serviços e Contato, acessadas pelo menu
+- Oito serviços da agência, de gestão de redes sociais e tráfego pago a desenvolvimento de software
+- Contato pelo WhatsApp e links para Instagram, Facebook e TikTok
+- Menu fixo que muda de cor ao rolar a página, com menu próprio no celular
+- Layout responsivo, do celular ao desktop
+
+## Stack
+
+- Next.js 14 (Pages Router) com TypeScript
+- Tailwind CSS
+- shadcn/ui (Radix UI e class-variance-authority)
+- Phosphor Icons
+- ESLint com a config da Rocketseat
+- Deploy na Vercel
+
+## Como rodar
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# pré-requisito: Node.js 18.17 ou mais recente
+npm install
+npm run dev      # http://localhost:3000
+
+npm run build    # build de produção
+npm run start    # serve o build
+npm run lint     # lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+O projeto não usa variáveis de ambiente.
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+## Status
 
-[API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
-
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
-
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Concluído. O site está publicado na Vercel.
